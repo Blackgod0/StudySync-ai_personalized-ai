@@ -1,0 +1,34 @@
+project_id = "edgkfxvlusfgvnumebbd"
+
+[functions.generate-questions]
+verify_jwt = false
+
+[functions.generate-coding-question]
+verify_jwt = false
+
+[functions.evaluate-code]
+verify_jwt = false
+
+[functions.generate-schedule]
+verify_jwt = false
+
+[functions.explain-topic]
+verify_jwt = false
+
+[functions.send-study-reminder]
+verify_jwt = false
+
+[functions.analyze-performance]
+verify_jwt = false
+
+[functions.sync-coding-to-study-plan]
+verify_jwt = false
+
+[functions.generate-hint]
+verify_jwt = false
+
+[functions.generate-adaptive-test]
+verify_jwt = false
+
+[functions.analyze-test-performance]
+verify_jwt = false
