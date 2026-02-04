@@ -12,3 +12,5 @@ CREATE TABLE "study_plans" (
 
 -- AddForeignKey
 ALTER TABLE "study_plans" ADD CONSTRAINT "study_plans_profileId_fkey" FOREIGN KEY ("profileId") REFERENCES "profiles"("id") ON DELETE RESTRICT ON UPDATE CASCADE;
+
+-- push try
